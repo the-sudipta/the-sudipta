@@ -29,27 +29,27 @@
   <g opacity=".45">
       <path d="M70 405H1130M70 322H1130M70 239H1130M70 156H1130" stroke="#334155"/>
     </g>
-    <rect x="92" y="389.1" width="30" height="15.9" rx="8" fill="#22D3EE" opacity=".72"/>
-    <text x="107" y="440" text-anchor="middle" class="micro">13</text><rect x="144" y="401.3" width="30" height="3.7" rx="8" fill="#22D3EE" opacity=".72"/>
-    <text x="159" y="440" text-anchor="middle" class="micro">3</text><rect x="196" y="397.6" width="30" height="7.4" rx="8" fill="#22D3EE" opacity=".72"/>
-    <text x="211" y="440" text-anchor="middle" class="micro">6</text><rect x="248" y="395.2" width="30" height="9.8" rx="8" fill="#22D3EE" opacity=".72"/>
+    <rect x="92" y="388.9" width="30" height="16.1" rx="8" fill="#22D3EE" opacity=".72"/>
+    <text x="107" y="440" text-anchor="middle" class="micro">13</text><rect x="144" y="396.3" width="30" height="8.7" rx="8" fill="#22D3EE" opacity=".72"/>
+    <text x="159" y="440" text-anchor="middle" class="micro">7</text><rect x="196" y="402.5" width="30" height="2.5" rx="8" fill="#22D3EE" opacity=".72"/>
+    <text x="211" y="440" text-anchor="middle" class="micro">2</text><rect x="248" y="395.1" width="30" height="9.9" rx="8" fill="#22D3EE" opacity=".72"/>
     <text x="263" y="440" text-anchor="middle" class="micro">8</text><rect x="300" y="402.5" width="30" height="2.5" rx="8" fill="#22D3EE" opacity=".72"/>
     <text x="315" y="440" text-anchor="middle" class="micro">2</text><rect x="352" y="403.0" width="30" height="2.0" rx="8" fill="#22D3EE" opacity=".72"/>
-    <text x="367" y="440" text-anchor="middle" class="micro">0</text><rect x="404" y="403.0" width="30" height="2.0" rx="8" fill="#22D3EE" opacity=".72"/>
-    <text x="419" y="440" text-anchor="middle" class="micro">0</text><rect x="456" y="387.8" width="30" height="17.2" rx="8" fill="#22D3EE" opacity=".72"/>
-    <text x="471" y="440" text-anchor="middle" class="micro">14</text><rect x="508" y="397.6" width="30" height="7.4" rx="8" fill="#22D3EE" opacity=".72"/>
-    <text x="523" y="440" text-anchor="middle" class="micro">6</text><rect x="560" y="398.9" width="30" height="6.1" rx="8" fill="#22D3EE" opacity=".72"/>
-    <text x="575" y="440" text-anchor="middle" class="micro">5</text><rect x="612" y="206.5" width="30" height="198.5" rx="8" fill="#22D3EE" opacity=".72"/>
-    <text x="627" y="440" text-anchor="middle" class="micro">162</text><rect x="664" y="232.2" width="30" height="172.8" rx="8" fill="#22D3EE" opacity=".72"/>
-    <text x="679" y="440" text-anchor="middle" class="micro">141</text><rect x="716" y="369.5" width="30" height="35.5" rx="8" fill="#22D3EE" opacity=".72"/>
-    <text x="731" y="440" text-anchor="middle" class="micro">29</text><rect x="768" y="362.1" width="30" height="42.9" rx="8" fill="#22D3EE" opacity=".72"/>
-    <text x="783" y="440" text-anchor="middle" class="micro">35</text><rect x="820" y="155.0" width="30" height="250.0" rx="8" fill="#22D3EE" opacity=".72"/>
-    <text x="835" y="440" text-anchor="middle" class="micro">204</text><rect x="872" y="177.1" width="30" height="227.9" rx="8" fill="#22D3EE" opacity=".72"/>
-    <text x="887" y="440" text-anchor="middle" class="micro">186</text><rect x="924" y="400.1" width="30" height="4.9" rx="8" fill="#22D3EE" opacity=".72"/>
-    <text x="939" y="440" text-anchor="middle" class="micro">4</text><rect x="976" y="403.0" width="30" height="2.0" rx="8" fill="#22D3EE" opacity=".72"/>
-    <text x="991" y="440" text-anchor="middle" class="micro">1</text><rect x="1028" y="403.0" width="30" height="2.0" rx="8" fill="#22D3EE" opacity=".72"/>
-    <text x="1043" y="440" text-anchor="middle" class="micro">0</text><rect x="1080" y="359.7" width="30" height="45.3" rx="8" fill="#22D3EE" opacity=".72"/>
-    <text x="1095" y="440" text-anchor="middle" class="micro">37</text>
+    <text x="367" y="440" text-anchor="middle" class="micro">0</text><rect x="404" y="398.8" width="30" height="6.2" rx="8" fill="#22D3EE" opacity=".72"/>
+    <text x="419" y="440" text-anchor="middle" class="micro">5</text><rect x="456" y="393.9" width="30" height="11.1" rx="8" fill="#22D3EE" opacity=".72"/>
+    <text x="471" y="440" text-anchor="middle" class="micro">9</text><rect x="508" y="396.3" width="30" height="8.7" rx="8" fill="#22D3EE" opacity=".72"/>
+    <text x="523" y="440" text-anchor="middle" class="micro">7</text><rect x="560" y="400.0" width="30" height="5.0" rx="8" fill="#22D3EE" opacity=".72"/>
+    <text x="575" y="440" text-anchor="middle" class="micro">4</text><rect x="612" y="178.5" width="30" height="226.5" rx="8" fill="#22D3EE" opacity=".72"/>
+    <text x="627" y="440" text-anchor="middle" class="micro">183</text><rect x="664" y="237.9" width="30" height="167.1" rx="8" fill="#22D3EE" opacity=".72"/>
+    <text x="679" y="440" text-anchor="middle" class="micro">135</text><rect x="716" y="387.7" width="30" height="17.3" rx="8" fill="#22D3EE" opacity=".72"/>
+    <text x="731" y="440" text-anchor="middle" class="micro">14</text><rect x="768" y="359.2" width="30" height="45.8" rx="8" fill="#22D3EE" opacity=".72"/>
+    <text x="783" y="440" text-anchor="middle" class="micro">37</text><rect x="820" y="155.0" width="30" height="250.0" rx="8" fill="#22D3EE" opacity=".72"/>
+    <text x="835" y="440" text-anchor="middle" class="micro">202</text><rect x="872" y="172.3" width="30" height="232.7" rx="8" fill="#22D3EE" opacity=".72"/>
+    <text x="887" y="440" text-anchor="middle" class="micro">188</text><rect x="924" y="402.5" width="30" height="2.5" rx="8" fill="#22D3EE" opacity=".72"/>
+    <text x="939" y="440" text-anchor="middle" class="micro">2</text><rect x="976" y="403.0" width="30" height="2.0" rx="8" fill="#22D3EE" opacity=".72"/>
+    <text x="991" y="440" text-anchor="middle" class="micro">1</text><rect x="1028" y="393.9" width="30" height="11.1" rx="8" fill="#22D3EE" opacity=".72"/>
+    <text x="1043" y="440" text-anchor="middle" class="micro">9</text><rect x="1080" y="370.3" width="30" height="34.7" rx="8" fill="#22D3EE" opacity=".72"/>
+    <text x="1095" y="440" text-anchor="middle" class="micro">28</text>
     <text x="90" y="478" class="small">Numbers below each bar are weekly contribution totals.</text>
   <text x="70" y="508" class="micro">AUTO-GENERATED BY WORKFLOW - UPDATED 2026-12-09</text>
 </svg>
