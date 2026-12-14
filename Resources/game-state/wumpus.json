@@ -1,27 +1,27 @@
 {
   "version": 1,
-  "date": "2026-12-07",
-  "week": "2026-W50",
-  "resetCounter": 27,
-  "activeIssueNumber": 28,
-  "activeIssueUrl": "https://github.com/the-sudipta/the-sudipta/issues/28",
+  "date": "2026-12-14",
+  "week": "2026-W51",
+  "resetCounter": 28,
+  "activeIssueNumber": 29,
+  "activeIssueUrl": "https://github.com/the-sudipta/the-sudipta/issues/29",
   "layout": {
     "size": 4,
-    "mission": "Stabilize the Security Core",
-    "wumpus": "A3",
+    "mission": "Trace the Blockchain Ledger",
+    "wumpus": "C3",
     "pits": [
-      "B4",
-      "D3"
-    ],
-    "bats": [
+      "A4",
       "D4"
     ],
+    "bats": [
+      "D2"
+    ],
     "artifacts": {
-      "A1": "Algorithm Relic",
-      "C2": "Security Key",
-      "A2": "Blockchain Ledger",
-      "C3": "Bioinformatics Sample",
-      "B3": "Quantum Fragment"
+      "D3": "Algorithm Relic",
+      "C4": "Security Key",
+      "B3": "Blockchain Ledger",
+      "B1": "Bioinformatics Sample",
+      "C1": "Quantum Fragment"
     }
   },
   "player": {
@@ -37,6 +37,18 @@
   ],
   "collected": [],
   "history": [
+    {
+      "actor": "the-sudipta",
+      "command": "/render",
+      "message": "Rendered the current cave state.",
+      "at": "2026-12-14T07:39:51.019Z"
+    },
+    {
+      "actor": "github",
+      "command": "/weekly-reset",
+      "message": "A new weekly cave has opened for 2026-W51.",
+      "at": "2026-12-14T07:39:51.019Z"
+    },
     {
       "actor": "the-sudipta",
       "command": "/render",
@@ -72,18 +84,6 @@
       "command": "/weekly-reset",
       "message": "A new weekly cave has opened for 2026-W48.",
       "at": "2026-11-22T23:31:14.072Z"
-    },
-    {
-      "actor": "the-sudipta",
-      "command": "/render",
-      "message": "Rendered the current cave state.",
-      "at": "2026-11-15T22:43:21.419Z"
-    },
-    {
-      "actor": "github",
-      "command": "/weekly-reset",
-      "message": "A new weekly cave has opened for 2026-W47.",
-      "at": "2026-11-15T22:43:21.419Z"
     }
   ],
   "latest": {
