@@ -1,27 +1,27 @@
 {
   "version": 1,
-  "date": "2026-12-14",
-  "week": "2026-W51",
-  "resetCounter": 28,
-  "activeIssueNumber": 29,
-  "activeIssueUrl": "https://github.com/the-sudipta/the-sudipta/issues/29",
+  "date": "2026-12-21",
+  "week": "2026-W52",
+  "resetCounter": 29,
+  "activeIssueNumber": 30,
+  "activeIssueUrl": "https://github.com/the-sudipta/the-sudipta/issues/30",
   "layout": {
     "size": 4,
-    "mission": "Trace the Blockchain Ledger",
-    "wumpus": "C3",
+    "mission": "Repair the System Blueprint",
+    "wumpus": "A4",
     "pits": [
-      "A4",
-      "D4"
+      "C1",
+      "C3"
     ],
     "bats": [
-      "D2"
+      "B4"
     ],
     "artifacts": {
-      "D3": "Algorithm Relic",
-      "C4": "Security Key",
-      "B3": "Blockchain Ledger",
-      "B1": "Bioinformatics Sample",
-      "C1": "Quantum Fragment"
+      "D4": "Algorithm Relic",
+      "A1": "Security Key",
+      "B1": "Blockchain Ledger",
+      "D3": "Bioinformatics Sample",
+      "A3": "Quantum Fragment"
     }
   },
   "player": {
@@ -37,6 +37,18 @@
   ],
   "collected": [],
   "history": [
+    {
+      "actor": "the-sudipta",
+      "command": "/render",
+      "message": "Rendered the current cave state.",
+      "at": "2026-12-20T21:25:52.673Z"
+    },
+    {
+      "actor": "github",
+      "command": "/weekly-reset",
+      "message": "A new weekly cave has opened for 2026-W52.",
+      "at": "2026-12-20T21:25:52.673Z"
+    },
     {
       "actor": "the-sudipta",
       "command": "/render",
@@ -72,18 +84,6 @@
       "command": "/weekly-reset",
       "message": "A new weekly cave has opened for 2026-W49.",
       "at": "2026-11-29T23:57:47.110Z"
-    },
-    {
-      "actor": "the-sudipta",
-      "command": "/render",
-      "message": "Rendered the current cave state.",
-      "at": "2026-11-22T23:31:14.072Z"
-    },
-    {
-      "actor": "github",
-      "command": "/weekly-reset",
-      "message": "A new weekly cave has opened for 2026-W48.",
-      "at": "2026-11-22T23:31:14.072Z"
     }
   ],
   "latest": {
